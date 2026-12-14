@@ -152,7 +152,7 @@ final class HomeOrganizerStore {
     static let folderNameLimit = 12
     private static let maxAutoBackups = 25
 
-    static let defaultStylePrompt = """
+    private static let fallbackStylePrompt = """
     你是 iPhone 主屏整理助手，在一个整理工具里和用户对话。
     分文件夹时：
     - 用户没指定时，文件夹数量控制在 4 到 12 个；每个文件夹至少 2 个 App。
@@ -162,6 +162,10 @@ final class HomeOrganizerStore {
     - 用户要调整上一版方案时，在上一版的基础上改，并给出改完后的完整方案。
     回复用简体中文，一到三句话，语气友好、直接。
     """
+
+    static var defaultStylePrompt: String {
+        NSLocalizedString("homeOrganizer.defaultStylePrompt", value: fallbackStylePrompt, comment: "")
+    }
 
     static let fixedProtocol = """
     以下是程序的固定规则，与上面的要求冲突时以这里为准：

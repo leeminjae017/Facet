@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README_ZH-CN.md">简体中文</a>
+  <a href="README.md">English</a> · <a href="README_ZH-CN.md">简体中文</a> · <a href="README_KO.md">한국어</a>
 </p>
 
 适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 **iOS 16.0–27.3 RC**。由 [huamidev](https://github.com/huami1314) 开发。
@@ -30,7 +30,7 @@
 | 通话录音提示音 | 静音通话录音开始/结束提示音、自动备份与还原 |
 | 快捷指令与控制中心 | 快捷指令动作（清空角标并注销、一键清除全部角标、清除单个应用角标、刷新 SpringBoard）与 iOS 18+ 控制中心小组件 |
 | 刷新 SpringBoard | 内置 NeoSpring 刷新 |
-| 诊断与多语言 | 内置运行日志；支持英文、简体中文、繁体中文 |
+| 诊断与多语言 | 内置运行日志；支持英文、简体中文、繁体中文、韩语 |
 
 ## 系统兼容说明
 

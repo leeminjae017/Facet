@@ -82,6 +82,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		02613AC6A2DC94C0F400AC32 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
 		066D2BAFFD09E14B51B6593B /* WalletCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletCard.swift; sourceTree = "<group>"; };
 		0EAE9425FC10390CBDDA72A4 /* FacetLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FacetLog.swift; sourceTree = "<group>"; };
 		1097748D7EC9B75715A7F8D0 /* ToneStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToneStore.swift; sourceTree = "<group>"; };
@@ -115,6 +116,7 @@
 		973EC022838148FEC7718A70 /* Facet.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Facet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D031D140874981A3633F3C6 /* HomeOrganizerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeOrganizerStore.swift; sourceTree = "<group>"; };
 		A30A753F0E7AD6D984F0188B /* FacetWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FacetWidgets.swift; sourceTree = "<group>"; };
+		A5519B383662C9C09683B0FA /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A901B6C8D5B4A624211500AA /* StoredFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoredFile.swift; sourceTree = "<group>"; };
 		AA7B13505F2F47952CFA13D2 /* CardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardStore.swift; sourceTree = "<group>"; };
 		B52EBF6A79A38293EB9112D5 /* StatusBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StatusBar.h; sourceTree = "<group>"; };
@@ -329,6 +331,7 @@
 			knownRegions = (
 				Base,
 				en,
+				ko,
 				"zh-Hans",
 				"zh-Hant",
 			);
@@ -439,6 +442,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				2F54F89C6571B5D2F06F1111 /* en */,
+				02613AC6A2DC94C0F400AC32 /* ko */,
 				D88C1E3ABA103C55B79D2CFD /* zh-Hans */,
 				2FFEC38598ABB84033F0C509 /* zh-Hant */,
 			);
@@ -449,6 +453,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				EDA542404A4473E908506A27 /* en */,
+				A5519B383662C9C09683B0FA /* ko */,
 				74DEF956E01DAC6728F07149 /* zh-Hans */,
 				4A9377ACC45F03603D45CD46 /* zh-Hant */,
 			);

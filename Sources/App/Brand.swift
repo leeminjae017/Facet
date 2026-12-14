@@ -6,8 +6,8 @@
 
 import Foundation
 
-/// NSLocalizedString wrapper. Keys are the English source strings; zh-Hans and
-/// zh-Hant translations live in <lang>.lproj/Localizable.strings. A missing key
+/// NSLocalizedString wrapper. Keys are the English source strings; zh-Hans,
+/// zh-Hant and ko translations live in <lang>.lproj/Localizable.strings. A missing key
 /// falls back to the English source.
 func L(_ key: String) -> String { NSLocalizedString(key, comment: "") }
 

@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README_ZH-CN.md">简体中文</a>
+  <a href="README.md">English</a> · <a href="README_ZH-CN.md">简体中文</a> · <a href="README_KO.md">한국어</a>
 </p>
 
 An iOS customization utility for Wallet card artwork, custom app icons, app badges, status bar overrides, camera switches, system tweaks, call recording tones, Shortcuts, and Control Center widgets. Supports **iOS 16.0–27.3 RC**. Developed by [huamidev](https://github.com/huami1314).
@@ -30,7 +30,7 @@ An iOS customization utility for Wallet card artwork, custom app icons, app badg
 | Call Recording Tones | Silence call recording start/stop disclosure tones, automatic backup & restore |
 | Shortcuts & Control Center | App Intents (Clear Badges & Respring, Clear All App Badges, Clear App Badge for a single app, Refresh SpringBoard) & iOS 18+ Control Center widgets |
 | Refresh SpringBoard | Built-in NeoSpring respring |
-| Diagnostics & Languages | Built-in log viewer; English, Simplified Chinese, Traditional Chinese |
+| Diagnostics & Languages | Built-in log viewer; English, Simplified Chinese, Traditional Chinese, Korean |
 
 ## Compatibility
 
